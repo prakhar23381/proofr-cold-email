@@ -6,6 +6,16 @@
 
 ---
 
+## Progress (updated 14:57 IST)
+- [x] Phase 0: setup, repo https://github.com/prakhar23381/proofr-cold-email, live at **https://common-ground-outreach.vercel.app**
+- [x] Phase 1: 26 startups / 53 founders, sourced; email verifier run on all 53 (20 verified, 30 catch-all best guess)
+- [x] Phase 2: APIs + 9 unit tests
+- [x] Phase 3: frontend checkpoint (decisions in §6)
+- [x] Phase 4: frontend; full flow verified in a headless browser on the production URL
+- [ ] Phase 5: Gmail SMTP env vars on Vercel (needs the user's app password) and a real test send
+- [x] Phase 6: docs/METHODOLOGY.md + docs/SUBMISSION_NOTES.md written; [ ] publish as a Google Doc (anyone with the link)
+- [ ] Phase 7: submit on Tally
+
 ## 0. How to read this plan
 
 - The work is split into **8 phases (0–7)**, and each one has a time box, deliverables and a "done when" check.
