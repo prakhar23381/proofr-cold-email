@@ -70,6 +70,8 @@ export const ProfileFacts = z.object({
     })
     .default({ roles: [], sectors: [], cities: [], stages: [] }),
   pitch: z.string().default(""),
+  /** Per-topic proof from the CV, e.g. hiring -> "designed an AI-powered applicant tracking system at Talnt" */
+  evidence: z.array(z.object({ topic: z.string(), text: z.string(), source: z.string() })).default([]),
 });
 export type ProfileFacts = z.infer<typeof ProfileFacts>;
 
@@ -80,8 +82,8 @@ export type Reason = {
   weight: number;
   /** Short chip label, e.g. "Both IIT Delhi" */
   label: string;
-  /** Full sentence usable inside an email, always a true statement */
-  sentence: string;
+  /** Full first-person sentence usable inside an email; only set when it is a true, specific statement */
+  sentence?: string;
 };
 
 export type Match = {
