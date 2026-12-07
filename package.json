@@ -8,8 +8,8 @@
     "start": "next start",
     "lint": "eslint",
     "test": "vitest run",
-    "db:build": "tsx scripts/build-db.ts",
-    "emails:find": "tsx scripts/find-emails.ts"
+    "emails:find": "tsx scripts/find-emails.ts",
+    "db:export": "tsx scripts/export-csv.ts"
   },
   "dependencies": {
     "fuse.js": "^7.5.0",
