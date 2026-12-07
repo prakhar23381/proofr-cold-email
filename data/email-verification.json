@@ -1,0 +1,1083 @@
+{
+  "generatedAt": "2026-12-07T08:21:48.856Z",
+  "method": "pattern + MX + SMTP RCPT (no DATA) + catch-all detection",
+  "stats": {
+    "startups": 26,
+    "founders": 53,
+    "domainsWithMx": 26,
+    "smtpReachable": 26,
+    "catchAllDomains": 15,
+    "verified": 20,
+    "catchAll": 30,
+    "unverified": 2,
+    "invalid": 1,
+    "providers": {
+      "Google Workspace": 24,
+      "Microsoft 365": 2
+    },
+    "verifiedPatterns": {
+      "first": 20
+    }
+  },
+  "domains": [
+    {
+      "domain": "appsmith.com",
+      "mx": [
+        "aspmx.l.google.com",
+        "alt1.aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
+        "alt4.aspmx.l.google.com",
+        "alt3.aspmx.l.google.com"
+      ],
+      "provider": "Google Workspace",
+      "catchAll": true,
+      "smtpReachable": true
+    },
+    {
+      "domain": "atlan.com",
+      "mx": [
+        "aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
+        "alt1.aspmx.l.google.com",
+        "alt4.aspmx.l.google.com",
+        "alt3.aspmx.l.google.com"
+      ],
+      "provider": "Google Workspace",
+      "catchAll": true,
+      "smtpReachable": true
+    },
+    {
+      "domain": "atomicwork.com",
+      "mx": [
+        "atomicwork-com.mail.protection.outlook.com"
+      ],
+      "provider": "Microsoft 365",
+      "catchAll": false,
+      "smtpReachable": true
+    },
+    {
+      "domain": "bolna.ai",
+      "mx": [
+        "smtp.google.com"
+      ],
+      "provider": "Google Workspace",
+      "catchAll": true,
+      "smtpReachable": true
+    },
+    {
+      "domain": "composio.dev",
+      "mx": [
+        "aspmx.l.google.com",
+        "alt1.aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
+        "alt4.aspmx.l.google.com",
+        "alt3.aspmx.l.google.com"
+      ],
+      "provider": "Google Workspace",
+      "catchAll": true,
+      "smtpReachable": true
+    },
+    {
+      "domain": "dodopayments.com",
+      "mx": [
+        "smtp.google.com"
+      ],
+      "provider": "Google Workspace",
+      "catchAll": true,
+      "smtpReachable": true
+    },
+    {
+      "domain": "emergent.sh",
+      "mx": [
+        "aspmx.l.google.com",
+        "alt1.aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
+        "aspmx2.googlemail.com",
+        "aspmx3.googlemail.com"
+      ],
+      "provider": "Google Workspace",
+      "catchAll": false,
+      "smtpReachable": true
+    },
+    {
+      "domain": "fampay.in",
+      "mx": [
+        "aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
+        "alt1.aspmx.l.google.com",
+        "alt3.aspmx.l.google.com",
+        "alt4.aspmx.l.google.com"
+      ],
+      "provider": "Google Workspace",
+      "catchAll": false,
+      "smtpReachable": true
+    },
+    {
+      "domain": "hasura.io",
+      "mx": [
+        "aspmx.l.google.com",
+        "alt1.aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
+        "aspmx2.googlemail.com",
+        "aspmx3.googlemail.com"
+      ],
+      "provider": "Google Workspace",
+      "catchAll": true,
+      "smtpReachable": true
+    },
+    {
+      "domain": "hoppscotch.io",
+      "mx": [
+        "aspmx.l.google.com",
+        "alt1.aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
+        "alt4.aspmx.l.google.com",
+        "alt3.aspmx.l.google.com"
+      ],
+      "provider": "Google Workspace",
+      "catchAll": true,
+      "smtpReachable": true
+    },
+    {
+      "domain": "myjar.app",
+      "mx": [
+        "aspmx.l.google.com",
+        "alt1.aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
+        "alt4.aspmx.l.google.com",
+        "alt3.aspmx.l.google.com"
+      ],
+      "provider": "Google Workspace",
+      "catchAll": false,
+      "smtpReachable": true
+    },
+    {
+      "domain": "pixxel.space",
+      "mx": [
+        "smtp.google.com"
+      ],
+      "provider": "Google Workspace",
+      "catchAll": true,
+      "smtpReachable": true
+    },
+    {
+      "domain": "plane.so",
+      "mx": [
+        "aspmx.l.google.com",
+        "alt1.aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
+        "alt3.aspmx.l.google.com",
+        "alt4.aspmx.l.google.com"
+      ],
+      "provider": "Google Workspace",
+      "catchAll": true,
+      "smtpReachable": true
+    },
+    {
+      "domain": "plumhq.com",
+      "mx": [
+        "smtp.google.com"
+      ],
+      "provider": "Google Workspace",
+      "catchAll": true,
+      "smtpReachable": true
+    },
+    {
+      "domain": "rocketlane.com",
+      "mx": [
+        "aspmx.l.google.com",
+        "alt1.aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
+        "alt3.aspmx.l.google.com",
+        "alt4.aspmx.l.google.com",
+        "inbound-smtp.us-east-1.amazonaws.com",
+        "zmyise7rtc7vcxavtcg5vwviuhbfo4gcpigqyrirbxsmevbq3gwa.mx-verification.google.com"
+      ],
+      "provider": "Google Workspace",
+      "catchAll": false,
+      "smtpReachable": true
+    },
+    {
+      "domain": "sarvam.ai",
+      "mx": [
+        "smtp.google.com"
+      ],
+      "provider": "Google Workspace",
+      "catchAll": false,
+      "smtpReachable": true
+    },
+    {
+      "domain": "signoz.io",
+      "mx": [
+        "aspmx.l.google.com",
+        "alt1.aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
+        "aspmx3.googlemail.com",
+        "aspmx2.googlemail.com"
+      ],
+      "provider": "Google Workspace",
+      "catchAll": true,
+      "smtpReachable": true
+    },
+    {
+      "domain": "simplismart.ai",
+      "mx": [
+        "aspmx.l.google.com",
+        "alt1.aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
+        "alt3.aspmx.l.google.com",
+        "alt4.aspmx.l.google.com"
+      ],
+      "provider": "Google Workspace",
+      "catchAll": true,
+      "smtpReachable": true
+    },
+    {
+      "domain": "skyroot.in",
+      "mx": [
+        "skyroot-in-1.fortimailcloud.com",
+        "skyroot-in-2.fortimailcloud.com",
+        "skyroot-in.mail.protection.outlook.com"
+      ],
+      "provider": "Microsoft 365",
+      "catchAll": false,
+      "smtpReachable": true
+    },
+    {
+      "domain": "smallest.ai",
+      "mx": [
+        "smtp.google.com"
+      ],
+      "provider": "Google Workspace",
+      "catchAll": false,
+      "smtpReachable": true
+    },
+    {
+      "domain": "spotdraft.com",
+      "mx": [
+        "aspmx.l.google.com",
+        "alt1.aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
+        "aspmx3.googlemail.com",
+        "aspmx2.googlemail.com"
+      ],
+      "provider": "Google Workspace",
+      "catchAll": false,
+      "smtpReachable": true
+    },
+    {
+      "domain": "sprinto.com",
+      "mx": [
+        "aspmx.l.google.com",
+        "alt1.aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
+        "alt3.aspmx.l.google.com",
+        "alt4.aspmx.l.google.com"
+      ],
+      "provider": "Google Workspace",
+      "catchAll": true,
+      "smtpReachable": true
+    },
+    {
+      "domain": "tooljet.com",
+      "mx": [
+        "aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
+        "alt1.aspmx.l.google.com",
+        "alt3.aspmx.l.google.com",
+        "alt4.aspmx.l.google.com"
+      ],
+      "provider": "Google Workspace",
+      "catchAll": true,
+      "smtpReachable": true
+    },
+    {
+      "domain": "ultrahuman.com",
+      "mx": [
+        "aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
+        "alt1.aspmx.l.google.com",
+        "alt3.aspmx.l.google.com",
+        "alt4.aspmx.l.google.com",
+        "tpgzqpfbcofjvk3bogble33kxnbczfyvpnn5fuf7hcx3o6ufzqzq.mx-verification.google.com"
+      ],
+      "provider": "Google Workspace",
+      "catchAll": true,
+      "smtpReachable": true
+    },
+    {
+      "domain": "unstop.com",
+      "mx": [
+        "aspmx.l.google.com",
+        "alt1.aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
+        "alt3.aspmx.l.google.com",
+        "alt4.aspmx.l.google.com"
+      ],
+      "provider": "Google Workspace",
+      "catchAll": false,
+      "smtpReachable": true
+    },
+    {
+      "domain": "zluri.com",
+      "mx": [
+        "aspmx.l.google.com",
+        "alt1.aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
+        "alt4.aspmx.l.google.com",
+        "alt3.aspmx.l.google.com"
+      ],
+      "provider": "Google Workspace",
+      "catchAll": false,
+      "smtpReachable": true
+    }
+  ],
+  "founders": [
+    {
+      "founderId": "appsmith-abhishek-nayak",
+      "startupId": "appsmith",
+      "address": "abhishek@appsmith.com",
+      "status": "catch-all",
+      "confidence": 0.45,
+      "method": "domain accepts all addresses; most common pattern",
+      "pattern": "first",
+      "tried": [],
+      "checkedAt": "2026-12-07T08:21:34.130Z"
+    },
+    {
+      "founderId": "appsmith-arpit-mohan",
+      "startupId": "appsmith",
+      "address": "arpit@appsmith.com",
+      "status": "catch-all",
+      "confidence": 0.45,
+      "method": "domain accepts all addresses; most common pattern",
+      "pattern": "first",
+      "tried": [],
+      "checkedAt": "2026-12-07T08:21:34.130Z"
+    },
+    {
+      "founderId": "appsmith-nikhil-nandagopal",
+      "startupId": "appsmith",
+      "address": "nikhil@appsmith.com",
+      "status": "catch-all",
+      "confidence": 0.45,
+      "method": "domain accepts all addresses; most common pattern",
+      "pattern": "first",
+      "tried": [],
+      "checkedAt": "2026-12-07T08:21:34.130Z"
+    },
+    {
+      "founderId": "atlan-prukalpa-sankar",
+      "startupId": "atlan",
+      "address": "prukalpa@atlan.com",
+      "status": "catch-all",
+      "confidence": 0.45,
+      "method": "domain accepts all addresses; most common pattern",
+      "pattern": "first",
+      "tried": [],
+      "checkedAt": "2026-12-07T08:21:24.985Z"
+    },
+    {
+      "founderId": "atlan-varun-banka",
+      "startupId": "atlan",
+      "address": "varun@atlan.com",
+      "status": "catch-all",
+      "confidence": 0.45,
+      "method": "domain accepts all addresses; most common pattern",
+      "pattern": "first",
+      "tried": [],
+      "checkedAt": "2026-12-07T08:21:24.985Z"
+    },
+    {
+      "founderId": "atomicwork-kiran-darisi",
+      "startupId": "atomicwork",
+      "address": "kiran@atomicwork.com",
+      "status": "unverified",
+      "confidence": 0.3,
+      "method": "smtp-temporary-failure; best pattern guess",
+      "pattern": "first",
+      "tried": [
+        {
+          "address": "kiran@atomicwork.com",
+          "code": 452,
+          "reply": "452 4.5.3 Too many recipients. Please try again later from [103.25.231.125]. (AS780090) [PN1PEPF000062B9.INDPRD01.PROD.OUTLOOK.COM 2026-12-07T08:21:40.435Z 08DF"
+        }
+      ],
+      "checkedAt": "2026-12-07T08:21:37.056Z"
+    },
+    {
+      "founderId": "atomicwork-parsuram-vijayasankar",
+      "startupId": "atomicwork",
+      "address": "parsuram@atomicwork.com",
+      "status": "unverified",
+      "confidence": 0.3,
+      "method": "smtp-temporary-failure; best pattern guess",
+      "pattern": "first",
+      "tried": [
+        {
+          "address": "parsuram@atomicwork.com",
+          "code": 452,
+          "reply": "452 4.5.3 Too many recipients. Please try again later from [103.25.231.125]. (AS780090) [PN1PEPF000062B9.INDPRD01.PROD.OUTLOOK.COM 2026-12-07T08:21:41.741Z 08DF"
+        }
+      ],
+      "checkedAt": "2026-12-07T08:21:37.056Z"
+    },
+    {
+      "founderId": "atomicwork-vijay-rayapati",
+      "startupId": "atomicwork",
+      "address": "vijay@atomicwork.com",
+      "status": "verified",
+      "confidence": 0.95,
+      "method": "smtp-rcpt-accepted (not catch-all)",
+      "pattern": "first",
+      "tried": [
+        {
+          "address": "vijay@atomicwork.com",
+          "code": 250,
+          "reply": "250 2.1.5 Recipient OK"
+        }
+      ],
+      "checkedAt": "2026-12-07T08:21:37.056Z"
+    },
+    {
+      "founderId": "bolna-maitreya-wagh",
+      "startupId": "bolna",
+      "address": "maitreya@bolna.ai",
+      "status": "catch-all",
+      "confidence": 0.45,
+      "method": "domain accepts all addresses; most common pattern",
+      "pattern": "first",
+      "tried": [],
+      "checkedAt": "2026-12-07T08:21:31.761Z"
+    },
+    {
+      "founderId": "bolna-prateek-sachan",
+      "startupId": "bolna",
+      "address": "prateek@bolna.ai",
+      "status": "catch-all",
+      "confidence": 0.45,
+      "method": "domain accepts all addresses; most common pattern",
+      "pattern": "first",
+      "tried": [],
+      "checkedAt": "2026-12-07T08:21:31.761Z"
+    },
+    {
+      "founderId": "composio-karan-vaidya",
+      "startupId": "composio",
+      "address": "karan@composio.dev",
+      "status": "catch-all",
+      "confidence": 0.45,
+      "method": "domain accepts all addresses; most common pattern",
+      "pattern": "first",
+      "tried": [],
+      "checkedAt": "2026-12-07T08:21:22.780Z"
+    },
+    {
+      "founderId": "composio-soham-ganatra",
+      "startupId": "composio",
+      "address": "soham@composio.dev",
+      "status": "catch-all",
+      "confidence": 0.45,
+      "method": "domain accepts all addresses; most common pattern",
+      "pattern": "first",
+      "tried": [],
+      "checkedAt": "2026-12-07T08:21:22.780Z"
+    },
+    {
+      "founderId": "dodo-ayush-agarwal",
+      "startupId": "dodo-payments",
+      "address": "ayush@dodopayments.com",
+      "status": "catch-all",
+      "confidence": 0.45,
+      "method": "domain accepts all addresses; most common pattern",
+      "pattern": "first",
+      "tried": [],
+      "checkedAt": "2026-12-07T08:21:41.200Z"
+    },
+    {
+      "founderId": "dodo-rishabh-goel",
+      "startupId": "dodo-payments",
+      "address": "rishabh@dodopayments.com",
+      "status": "catch-all",
+      "confidence": 0.45,
+      "method": "domain accepts all addresses; most common pattern",
+      "pattern": "first",
+      "tried": [],
+      "checkedAt": "2026-12-07T08:21:41.200Z"
+    },
+    {
+      "founderId": "emergent-madhav-jha",
+      "startupId": "emergent",
+      "address": "madhav@emergent.sh",
+      "status": "verified",
+      "confidence": 0.95,
+      "method": "smtp-rcpt-accepted (not catch-all)",
+      "pattern": "first",
+      "tried": [
+        {
+          "address": "madhav@emergent.sh",
+          "code": 250,
+          "reply": "250 2.1.5 OK d9443c01a7336-2f39b303423si84590505ad.174 - gsmtp"
+        }
+      ],
+      "checkedAt": "2026-12-07T08:21:22.780Z"
+    },
+    {
+      "founderId": "emergent-mukund-jha",
+      "startupId": "emergent",
+      "address": "mukund@emergent.sh",
+      "status": "verified",
+      "confidence": 0.95,
+      "method": "smtp-rcpt-accepted (not catch-all)",
+      "pattern": "first",
+      "tried": [
+        {
+          "address": "mukund@emergent.sh",
+          "code": 250,
+          "reply": "250 2.1.5 OK d9443c01a7336-2f39b303423si84590505ad.174 - gsmtp"
+        }
+      ],
+      "checkedAt": "2026-12-07T08:21:22.780Z"
+    },
+    {
+      "founderId": "fampay-kush-taneja",
+      "startupId": "fampay",
+      "address": "kush@fampay.in",
+      "status": "verified",
+      "confidence": 0.95,
+      "method": "smtp-rcpt-accepted (not catch-all)",
+      "pattern": "first",
+      "tried": [
+        {
+          "address": "kush@fampay.in",
+          "code": 250,
+          "reply": "250 2.1.5 OK 41be03b00d2f7-ce1237f5d03si16549256a12.216 - gsmtp"
+        }
+      ],
+      "checkedAt": "2026-12-07T08:21:36.477Z"
+    },
+    {
+      "founderId": "fampay-sambhav-jain",
+      "startupId": "fampay",
+      "address": "sambhav@fampay.in",
+      "status": "verified",
+      "confidence": 0.95,
+      "method": "smtp-rcpt-accepted (not catch-all)",
+      "pattern": "first",
+      "tried": [
+        {
+          "address": "sambhav@fampay.in",
+          "code": 250,
+          "reply": "250 2.1.5 OK 41be03b00d2f7-ce1237f5d03si16549256a12.216 - gsmtp"
+        }
+      ],
+      "checkedAt": "2026-12-07T08:21:36.477Z"
+    },
+    {
+      "founderId": "hasura-rajoshi-ghosh",
+      "startupId": "hasura",
+      "address": "rajoshi@hasura.io",
+      "status": "catch-all",
+      "confidence": 0.45,
+      "method": "domain accepts all addresses; most common pattern",
+      "pattern": "first",
+      "tried": [],
+      "checkedAt": "2026-12-07T08:21:29.413Z"
+    },
+    {
+      "founderId": "hasura-tanmai-gopal",
+      "startupId": "hasura",
+      "address": "tanmai@hasura.io",
+      "status": "catch-all",
+      "confidence": 0.45,
+      "method": "domain accepts all addresses; most common pattern",
+      "pattern": "first",
+      "tried": [],
+      "checkedAt": "2026-12-07T08:21:29.413Z"
+    },
+    {
+      "founderId": "hoppscotch-andrew-bastin",
+      "startupId": "hoppscotch",
+      "address": "andrew@hoppscotch.io",
+      "status": "catch-all",
+      "confidence": 0.45,
+      "method": "domain accepts all addresses; most common pattern",
+      "pattern": "first",
+      "tried": [],
+      "checkedAt": "2026-12-07T08:21:34.565Z"
+    },
+    {
+      "founderId": "hoppscotch-liyas-thomas",
+      "startupId": "hoppscotch",
+      "address": "liyas@hoppscotch.io",
+      "status": "catch-all",
+      "confidence": 0.45,
+      "method": "domain accepts all addresses; most common pattern",
+      "pattern": "first",
+      "tried": [],
+      "checkedAt": "2026-12-07T08:21:34.565Z"
+    },
+    {
+      "founderId": "jar-misbah-ashraf",
+      "startupId": "jar",
+      "address": null,
+      "status": "invalid",
+      "confidence": 0.05,
+      "method": "all 6 pattern candidates rejected by server",
+      "pattern": null,
+      "tried": [
+        {
+          "address": "misbah@myjar.app",
+          "code": 550,
+          "reply": "550 5.1.1  https://support.google.com/mail/?p=NoSuchUser 41be03b00d2f7-ce1519cecb2si3328365a12.198 - gsmtp"
+        },
+        {
+          "address": "misbah.ashraf@myjar.app",
+          "code": 550,
+          "reply": "550 5.1.1  https://support.google.com/mail/?p=NoSuchUser 41be03b00d2f7-ce1519cecb2si3328365a12.198 - gsmtp"
+        },
+        {
+          "address": "misbahashraf@myjar.app",
+          "code": 550,
+          "reply": "550 5.1.1  https://support.google.com/mail/?p=NoSuchUser 41be03b00d2f7-ce1519cecb2si3328365a12.198 - gsmtp"
+        },
+        {
+          "address": "mashraf@myjar.app",
+          "code": 550,
+          "reply": "550 5.1.1  https://support.google.com/mail/?p=NoSuchUser 41be03b00d2f7-ce1519cecb2si3328365a12.198 - gsmtp"
+        },
+        {
+          "address": "m.ashraf@myjar.app",
+          "code": 550,
+          "reply": "550 5.1.1  https://support.google.com/mail/?p=NoSuchUser 41be03b00d2f7-ce1519cecb2si3328365a12.198 - gsmtp"
+        },
+        {
+          "address": "misbaha@myjar.app",
+          "code": 550,
+          "reply": "550 5.1.1  https://support.google.com/mail/?p=NoSuchUser 41be03b00d2f7-ce1519cecb2si3328365a12.198 - gsmtp"
+        }
+      ],
+      "checkedAt": "2026-12-07T08:21:35.965Z"
+    },
+    {
+      "founderId": "jar-nishchay-ag",
+      "startupId": "jar",
+      "address": "nishchay@myjar.app",
+      "status": "verified",
+      "confidence": 0.95,
+      "method": "smtp-rcpt-accepted (not catch-all)",
+      "pattern": "first",
+      "tried": [
+        {
+          "address": "nishchay@myjar.app",
+          "code": 250,
+          "reply": "250 2.1.5 OK 41be03b00d2f7-ce1519cecb2si3328365a12.198 - gsmtp"
+        }
+      ],
+      "checkedAt": "2026-12-07T08:21:35.965Z"
+    },
+    {
+      "founderId": "pixxel-awais-ahmed",
+      "startupId": "pixxel",
+      "address": "awais@pixxel.space",
+      "status": "catch-all",
+      "confidence": 0.45,
+      "method": "domain accepts all addresses; most common pattern",
+      "pattern": "first",
+      "tried": [],
+      "checkedAt": "2026-12-07T08:21:36.489Z"
+    },
+    {
+      "founderId": "pixxel-kshitij-khandelwal",
+      "startupId": "pixxel",
+      "address": "kshitij@pixxel.space",
+      "status": "catch-all",
+      "confidence": 0.45,
+      "method": "domain accepts all addresses; most common pattern",
+      "pattern": "first",
+      "tried": [],
+      "checkedAt": "2026-12-07T08:21:36.489Z"
+    },
+    {
+      "founderId": "plane-vamsi-kurama",
+      "startupId": "plane",
+      "address": "vamsi@plane.so",
+      "status": "catch-all",
+      "confidence": 0.45,
+      "method": "domain accepts all addresses; most common pattern",
+      "pattern": "first",
+      "tried": [],
+      "checkedAt": "2026-12-07T08:21:22.778Z"
+    },
+    {
+      "founderId": "plane-vihar-kurama",
+      "startupId": "plane",
+      "address": "vihar@plane.so",
+      "status": "catch-all",
+      "confidence": 0.45,
+      "method": "domain accepts all addresses; most common pattern",
+      "pattern": "first",
+      "tried": [],
+      "checkedAt": "2026-12-07T08:21:22.778Z"
+    },
+    {
+      "founderId": "plum-abhishek-poddar",
+      "startupId": "plum",
+      "address": "abhishek@plumhq.com",
+      "status": "catch-all",
+      "confidence": 0.45,
+      "method": "domain accepts all addresses; most common pattern",
+      "pattern": "first",
+      "tried": [],
+      "checkedAt": "2026-12-07T08:21:40.671Z"
+    },
+    {
+      "founderId": "plum-saurabh-arora",
+      "startupId": "plum",
+      "address": "saurabh@plumhq.com",
+      "status": "catch-all",
+      "confidence": 0.45,
+      "method": "domain accepts all addresses; most common pattern",
+      "pattern": "first",
+      "tried": [],
+      "checkedAt": "2026-12-07T08:21:40.671Z"
+    },
+    {
+      "founderId": "rocketlane-srikrishnan-ganesan",
+      "startupId": "rocketlane",
+      "address": "srikrishnan@rocketlane.com",
+      "status": "verified",
+      "confidence": 0.95,
+      "method": "smtp-rcpt-accepted (not catch-all)",
+      "pattern": "first",
+      "tried": [
+        {
+          "address": "srikrishnan@rocketlane.com",
+          "code": 250,
+          "reply": "250 2.1.5 OK d9443c01a7336-2f3a79992fdsi63808365ad.106 - gsmtp"
+        }
+      ],
+      "checkedAt": "2026-12-07T08:21:27.097Z"
+    },
+    {
+      "founderId": "sarvam-pratyush-kumar",
+      "startupId": "sarvam",
+      "address": "pratyush@sarvam.ai",
+      "status": "verified",
+      "confidence": 0.95,
+      "method": "smtp-rcpt-accepted (not catch-all)",
+      "pattern": "first",
+      "tried": [
+        {
+          "address": "pratyush@sarvam.ai",
+          "code": 250,
+          "reply": "250 2.1.5 OK 41be03b00d2f7-ce1384bb52asi8927932a12.56 - gsmtp"
+        }
+      ],
+      "checkedAt": "2026-12-07T08:21:30.223Z"
+    },
+    {
+      "founderId": "sarvam-vivek-raghavan",
+      "startupId": "sarvam",
+      "address": "vivek@sarvam.ai",
+      "status": "verified",
+      "confidence": 0.95,
+      "method": "smtp-rcpt-accepted (not catch-all)",
+      "pattern": "first",
+      "tried": [
+        {
+          "address": "vivek@sarvam.ai",
+          "code": 250,
+          "reply": "250 2.1.5 OK 41be03b00d2f7-ce1384bb52asi8927932a12.56 - gsmtp"
+        }
+      ],
+      "checkedAt": "2026-12-07T08:21:30.223Z"
+    },
+    {
+      "founderId": "signoz-ankit-nayan",
+      "startupId": "signoz",
+      "address": "ankit@signoz.io",
+      "status": "catch-all",
+      "confidence": 0.45,
+      "method": "domain accepts all addresses; most common pattern",
+      "pattern": "first",
+      "tried": [],
+      "checkedAt": "2026-12-07T08:21:22.780Z"
+    },
+    {
+      "founderId": "signoz-pranay-prateek",
+      "startupId": "signoz",
+      "address": "pranay@signoz.io",
+      "status": "catch-all",
+      "confidence": 0.45,
+      "method": "domain accepts all addresses; most common pattern",
+      "pattern": "first",
+      "tried": [],
+      "checkedAt": "2026-12-07T08:21:22.780Z"
+    },
+    {
+      "founderId": "simplismart-amritanshu-jain",
+      "startupId": "simplismart",
+      "address": "amritanshu@simplismart.ai",
+      "status": "catch-all",
+      "confidence": 0.45,
+      "method": "domain accepts all addresses; most common pattern",
+      "pattern": "first",
+      "tried": [],
+      "checkedAt": "2026-12-07T08:21:22.780Z"
+    },
+    {
+      "founderId": "simplismart-devansh-ghatak",
+      "startupId": "simplismart",
+      "address": "devansh@simplismart.ai",
+      "status": "catch-all",
+      "confidence": 0.45,
+      "method": "domain accepts all addresses; most common pattern",
+      "pattern": "first",
+      "tried": [],
+      "checkedAt": "2026-12-07T08:21:22.780Z"
+    },
+    {
+      "founderId": "skyroot-naga-bharath-daka",
+      "startupId": "skyroot",
+      "address": "bharath@skyroot.in",
+      "status": "verified",
+      "confidence": 0.95,
+      "method": "smtp-rcpt-accepted (not catch-all)",
+      "pattern": "first",
+      "tried": [
+        {
+          "address": "bharath@skyroot.in",
+          "code": 250,
+          "reply": "250 2.1.5 <bharath@skyroot.in>... Recipient ok"
+        }
+      ],
+      "checkedAt": "2026-12-07T08:21:41.816Z"
+    },
+    {
+      "founderId": "skyroot-pawan-kumar-chandana",
+      "startupId": "skyroot",
+      "address": "pawan@skyroot.in",
+      "status": "verified",
+      "confidence": 0.95,
+      "method": "smtp-rcpt-accepted (not catch-all)",
+      "pattern": "first",
+      "tried": [
+        {
+          "address": "pawan@skyroot.in",
+          "code": 250,
+          "reply": "250 2.1.5 <pawan@skyroot.in>... Recipient ok"
+        }
+      ],
+      "checkedAt": "2026-12-07T08:21:41.816Z"
+    },
+    {
+      "founderId": "smallest-akshat-mandloi",
+      "startupId": "smallest-ai",
+      "address": "akshat@smallest.ai",
+      "status": "verified",
+      "confidence": 0.95,
+      "method": "smtp-rcpt-accepted (not catch-all)",
+      "pattern": "first",
+      "tried": [
+        {
+          "address": "akshat@smallest.ai",
+          "code": 250,
+          "reply": "250 2.1.5 OK d2e1a72fcca58-8de1172c928si21798033b3a.43 - gsmtp"
+        }
+      ],
+      "checkedAt": "2026-12-07T08:21:31.138Z"
+    },
+    {
+      "founderId": "smallest-sudarshan-kamath",
+      "startupId": "smallest-ai",
+      "address": "sudarshan@smallest.ai",
+      "status": "verified",
+      "confidence": 0.95,
+      "method": "smtp-rcpt-accepted (not catch-all)",
+      "pattern": "first",
+      "tried": [
+        {
+          "address": "sudarshan@smallest.ai",
+          "code": 250,
+          "reply": "250 2.1.5 OK d2e1a72fcca58-8de1172c928si21798033b3a.43 - gsmtp"
+        }
+      ],
+      "checkedAt": "2026-12-07T08:21:31.138Z"
+    },
+    {
+      "founderId": "spotdraft-madhav-bhagat",
+      "startupId": "spotdraft",
+      "address": "madhav@spotdraft.com",
+      "status": "verified",
+      "confidence": 0.95,
+      "method": "smtp-rcpt-accepted (not catch-all)",
+      "pattern": "first",
+      "tried": [
+        {
+          "address": "madhav@spotdraft.com",
+          "code": 250,
+          "reply": "250 2.1.5 OK 41be03b00d2f7-ce12383c174si15707732a12.316 - gsmtp"
+        }
+      ],
+      "checkedAt": "2026-12-07T08:21:27.316Z"
+    },
+    {
+      "founderId": "spotdraft-rohith-salim",
+      "startupId": "spotdraft",
+      "address": "rohith@spotdraft.com",
+      "status": "verified",
+      "confidence": 0.95,
+      "method": "smtp-rcpt-accepted (not catch-all)",
+      "pattern": "first",
+      "tried": [
+        {
+          "address": "rohith@spotdraft.com",
+          "code": 250,
+          "reply": "250 2.1.5 OK 41be03b00d2f7-ce12383c174si15707732a12.316 - gsmtp"
+        }
+      ],
+      "checkedAt": "2026-12-07T08:21:27.316Z"
+    },
+    {
+      "founderId": "spotdraft-shashank-bijapur",
+      "startupId": "spotdraft",
+      "address": "shashank@spotdraft.com",
+      "status": "verified",
+      "confidence": 0.95,
+      "method": "smtp-rcpt-accepted (not catch-all)",
+      "pattern": "first",
+      "tried": [
+        {
+          "address": "shashank@spotdraft.com",
+          "code": 250,
+          "reply": "250 2.1.5 OK 41be03b00d2f7-ce12383c174si15707732a12.316 - gsmtp"
+        }
+      ],
+      "checkedAt": "2026-12-07T08:21:27.316Z"
+    },
+    {
+      "founderId": "sprinto-girish-redekar",
+      "startupId": "sprinto",
+      "address": "girish@sprinto.com",
+      "status": "catch-all",
+      "confidence": 0.45,
+      "method": "domain accepts all addresses; most common pattern",
+      "pattern": "first",
+      "tried": [],
+      "checkedAt": "2026-12-07T08:21:27.044Z"
+    },
+    {
+      "founderId": "sprinto-raghuveer-kancherla",
+      "startupId": "sprinto",
+      "address": "raghuveer@sprinto.com",
+      "status": "catch-all",
+      "confidence": 0.45,
+      "method": "domain accepts all addresses; most common pattern",
+      "pattern": "first",
+      "tried": [],
+      "checkedAt": "2026-12-07T08:21:27.044Z"
+    },
+    {
+      "founderId": "tooljet-navaneeth-pk",
+      "startupId": "tooljet",
+      "address": "navaneeth@tooljet.com",
+      "status": "catch-all",
+      "confidence": 0.45,
+      "method": "domain accepts all addresses; most common pattern",
+      "pattern": "first",
+      "tried": [],
+      "checkedAt": "2026-12-07T08:21:34.382Z"
+    },
+    {
+      "founderId": "ultrahuman-mohit-kumar",
+      "startupId": "ultrahuman",
+      "address": "mohit@ultrahuman.com",
+      "status": "catch-all",
+      "confidence": 0.45,
+      "method": "domain accepts all addresses; most common pattern",
+      "pattern": "first",
+      "tried": [],
+      "checkedAt": "2026-12-07T08:21:38.844Z"
+    },
+    {
+      "founderId": "ultrahuman-vatsal-singhal",
+      "startupId": "ultrahuman",
+      "address": "vatsal@ultrahuman.com",
+      "status": "catch-all",
+      "confidence": 0.45,
+      "method": "domain accepts all addresses; most common pattern",
+      "pattern": "first",
+      "tried": [],
+      "checkedAt": "2026-12-07T08:21:38.844Z"
+    },
+    {
+      "founderId": "unstop-ankit-aggarwal",
+      "startupId": "unstop",
+      "address": "ankit@unstop.com",
+      "status": "verified",
+      "confidence": 0.95,
+      "method": "smtp-rcpt-accepted (not catch-all)",
+      "pattern": "first",
+      "tried": [
+        {
+          "address": "ankit@unstop.com",
+          "code": 250,
+          "reply": "250 2.1.5 OK 41be03b00d2f7-ce15a472445si600451a12.218 - gsmtp"
+        }
+      ],
+      "checkedAt": "2026-12-07T08:21:36.756Z"
+    },
+    {
+      "founderId": "zluri-chaithanya-yambari",
+      "startupId": "zluri",
+      "address": "chaithanya@zluri.com",
+      "status": "verified",
+      "confidence": 0.95,
+      "method": "smtp-rcpt-accepted (not catch-all)",
+      "pattern": "first",
+      "tried": [
+        {
+          "address": "chaithanya@zluri.com",
+          "code": 250,
+          "reply": "250 2.1.5 OK 41be03b00d2f7-ce147cf6fc7si7517299a12.73 - gsmtp"
+        }
+      ],
+      "checkedAt": "2026-12-07T08:21:27.189Z"
+    },
+    {
+      "founderId": "zluri-ritish-reddy",
+      "startupId": "zluri",
+      "address": "ritish@zluri.com",
+      "status": "verified",
+      "confidence": 0.95,
+      "method": "smtp-rcpt-accepted (not catch-all)",
+      "pattern": "first",
+      "tried": [
+        {
+          "address": "ritish@zluri.com",
+          "code": 250,
+          "reply": "250 2.1.5 OK 41be03b00d2f7-ce147cf6fc7si7517299a12.73 - gsmtp"
+        }
+      ],
+      "checkedAt": "2026-12-07T08:21:27.189Z"
+    },
+    {
+      "founderId": "zluri-sethu-meenakshisundaram",
+      "startupId": "zluri",
+      "address": "sethu@zluri.com",
+      "status": "verified",
+      "confidence": 0.95,
+      "method": "smtp-rcpt-accepted (not catch-all)",
+      "pattern": "first",
+      "tried": [
+        {
+          "address": "sethu@zluri.com",
+          "code": 250,
+          "reply": "250 2.1.5 OK 41be03b00d2f7-ce147cf6fc7si7517299a12.73 - gsmtp"
+        }
+      ],
+      "checkedAt": "2026-12-07T08:21:27.189Z"
+    }
+  ]
+}

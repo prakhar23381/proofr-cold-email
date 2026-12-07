@@ -1,0 +1,845 @@
+[
+  {
+    "id": "plane",
+    "name": "Plane",
+    "website": "https://plane.so",
+    "domain": "plane.so",
+    "city": "Hyderabad",
+    "sectors": ["devtools", "b2b-saas"],
+    "tags": ["open-source", "project-management", "productivity"],
+    "stage": "seed",
+    "investors": ["OSS Capital"],
+    "oneLiner": "Open-source project management tool (a self-hostable alternative to Jira and Linear).",
+    "techStack": ["Python", "Django", "TypeScript", "React", "Next.js", "PostgreSQL", "Redis"],
+    "hiringUrl": "https://plane.so/careers",
+    "whyWorkHere": "One of the most-starred open-source PM tools on GitHub, built by a small Indian team; engineers ship to a huge global user base.",
+    "founders": [
+      {
+        "id": "plane-vamsi-kurama", "name": "Vamsi Kurama", "firstName": "Vamsi", "lastName": "Kurama",
+        "role": "Co-founder & CEO", "education": [], "pastCompanies": [],
+        "highlights": ["Grew Plane from 2 to 30 people while it crossed 30k GitHub stars"],
+        "sources": ["https://techcrunch.com/?p=2632745", "https://fossunited.org/u/vamsi_kurama"]
+      },
+      {
+        "id": "plane-vihar-kurama", "name": "Vihar Kurama", "firstName": "Vihar", "lastName": "Kurama",
+        "role": "Co-founder & COO", "education": [], "pastCompanies": [],
+        "highlights": ["Pushed for Plane to be open-sourced early on"],
+        "sources": ["https://techcrunch.com/?p=2632745", "https://dev.to/vihar/our-story-of-building-an-open-core-pm-tool-growing-from-2-to-30-people-30k-github-stars-to-38pi"]
+      }
+    ],
+    "sources": ["https://plane.so/blog/plane-raises-4m-seed", "https://www.ycombinator.com/companies/plane"]
+  },
+  {
+    "id": "signoz",
+    "name": "SigNoz",
+    "website": "https://signoz.io",
+    "domain": "signoz.io",
+    "city": "Bengaluru",
+    "sectors": ["devtools", "observability"],
+    "tags": ["open-source", "observability", "analytics", "opentelemetry"],
+    "stage": "series-a",
+    "investors": ["Y Combinator"],
+    "oneLiner": "Open-source, OpenTelemetry-native observability platform (an open alternative to Datadog).",
+    "techStack": ["Go", "ClickHouse", "TypeScript", "React", "OpenTelemetry"],
+    "hiringUrl": "https://www.ycombinator.com/companies/signoz/jobs",
+    "whyWorkHere": "Deep infra problems (high-volume telemetry ingestion and querying) in an open-source product used worldwide.",
+    "founders": [
+      {
+        "id": "signoz-pranay-prateek", "name": "Pranay Prateek", "firstName": "Pranay", "lastName": "Prateek",
+        "role": "Co-founder & CEO",
+        "education": [{ "school": "IIT Madras" }],
+        "pastCompanies": [{ "name": "Microsoft" }],
+        "highlights": ["Raised $6.5M to take SigNoz to the cloud (2023)"],
+        "sources": ["https://ycombinator.com/companies/signoz", "https://techcrunch.com/2023/09/28/open-source-datadog-rival-signoz-lands-on-the-cloud-with-6-5m-investment"]
+      },
+      {
+        "id": "signoz-ankit-nayan", "name": "Ankit Nayan", "firstName": "Ankit", "lastName": "Nayan",
+        "role": "Co-founder & CTO",
+        "education": [{ "school": "IIT Delhi" }],
+        "pastCompanies": [{ "name": "Citi" }],
+        "highlights": [],
+        "sources": ["https://ycombinator.com/companies/signoz"]
+      }
+    ],
+    "sources": ["https://ycombinator.com/companies/signoz", "https://techcrunch.com/2023/09/28/open-source-datadog-rival-signoz-lands-on-the-cloud-with-6-5m-investment"]
+  },
+  {
+    "id": "composio",
+    "name": "Composio",
+    "website": "https://composio.dev",
+    "domain": "composio.dev",
+    "city": "Bengaluru",
+    "sectors": ["ai", "devtools"],
+    "tags": ["ai-agents", "integrations", "llm"],
+    "stage": "series-a",
+    "investors": ["Lightspeed", "Elevation Capital", "Together Fund"],
+    "oneLiner": "Integration and learning infrastructure that lets AI agents use real-world tools and APIs.",
+    "techStack": ["Python", "TypeScript"],
+    "whyWorkHere": "Sits at the centre of the AI-agent wave; integration-heavy backend work with a fast-growing developer community.",
+    "founders": [
+      {
+        "id": "composio-soham-ganatra", "name": "Soham Ganatra", "firstName": "Soham", "lastName": "Ganatra",
+        "role": "Co-founder & CEO",
+        "education": [{ "school": "IIT Bombay", "degree": "B.Tech Computer Science" }],
+        "pastCompanies": [],
+        "highlights": ["Former founding engineer and technical product manager", "Hit integration pain while building chatbots at an earlier startup"],
+        "sources": ["https://latent.space/wiki/soham-ganatra/", "https://lsvp.com/stories/investing-in-composio-building-the-backbone-of-ai-agent-intelligence/"]
+      },
+      {
+        "id": "composio-karan-vaidya", "name": "Karan Vaidya", "firstName": "Karan", "lastName": "Vaidya",
+        "role": "Co-founder & CTO",
+        "education": [{ "school": "IIT Bombay", "degree": "B.Tech Computer Science" }],
+        "pastCompanies": [{ "name": "Rubrik" }, { "name": "Nirvana Insurance" }, { "name": "Google" }],
+        "highlights": ["Built integrations and platform systems at Rubrik"],
+        "linkedin": "https://linkedin.com/in/kaavee315",
+        "sources": ["https://latent.space/wiki/karan-vaidya/", "https://india.entrepreneur.com/news-and-trends/composio-raises-usd-25-mn-from-lightspeed-to-advance/494938"]
+      }
+    ],
+    "sources": ["https://yourstory.com/ai-story/composio-funding-round-raises-29m-led-by-lightspeed-venture-partners", "https://analyticsindiamag.com/it-services/iit-bombay-duo-builds-platform-to-create-devin-like-ai-agents-effortlessly/"]
+  },
+  {
+    "id": "simplismart",
+    "name": "Simplismart",
+    "website": "https://simplismart.ai",
+    "domain": "simplismart.ai",
+    "city": "Bengaluru",
+    "sectors": ["ai", "infrastructure"],
+    "tags": ["mlops", "inference", "gpu"],
+    "stage": "series-b",
+    "founded": 2022,
+    "investors": ["Accel", "Shastra VC", "Titan Capital"],
+    "oneLiner": "Enterprise MLOps platform for running AI models fast and with fewer GPUs.",
+    "techStack": ["Python"],
+    "whyWorkHere": "Hard systems work on AI inference performance, backed by Accel and NVIDIA.",
+    "founders": [
+      {
+        "id": "simplismart-amritanshu-jain", "name": "Amritanshu Jain", "firstName": "Amritanshu", "lastName": "Jain",
+        "role": "Co-founder & CEO",
+        "education": [{ "school": "BITS Pilani" }],
+        "pastCompanies": [{ "name": "Oracle", "role": "Oracle Cloud Infrastructure" }],
+        "highlights": [],
+        "sources": ["https://techcrunch.com/2026/10/27/nvidia-backs-indian-startup-helping-companies-run-ai-models-with-fewer-gpus", "https://yourstory.com/2024/10/simplismart-bags-7-million-series-a-funding-round-led-by-accel"]
+      },
+      {
+        "id": "simplismart-devansh-ghatak", "name": "Devansh Ghatak", "firstName": "Devansh", "lastName": "Ghatak",
+        "role": "Co-founder & CTO",
+        "education": [{ "school": "BITS Pilani" }],
+        "pastCompanies": [{ "name": "Google", "role": "Google Search" }],
+        "highlights": [],
+        "sources": ["https://techcrunch.com/2026/10/27/nvidia-backs-indian-startup-helping-companies-run-ai-models-with-fewer-gpus", "https://analyticsindiamag.com/ai-news-updates/ex-oracle-and-google-engineers-ai-startup-raises-7-mn-funding-from-accel/"]
+      }
+    ],
+    "sources": ["https://yourstory.com/2024/10/simplismart-bags-7-million-series-a-funding-round-led-by-accel"]
+  },
+  {
+    "id": "emergent",
+    "name": "Emergent",
+    "website": "https://emergent.sh",
+    "domain": "emergent.sh",
+    "city": "Bengaluru",
+    "sectors": ["ai", "devtools"],
+    "tags": ["ai-coding", "agents", "no-code"],
+    "stage": "series-c",
+    "investors": ["Y Combinator", "Together Fund", "Lightspeed", "Khosla Ventures", "SoftBank"],
+    "oneLiner": "Agentic 'vibe coding' platform that builds full apps from natural-language prompts.",
+    "techStack": ["Python", "TypeScript", "React"],
+    "hiringUrl": "https://www.ycombinator.com/companies/emergent/jobs",
+    "whyWorkHere": "One of the fastest-growing Indian AI companies (unicorn within a year of launch), working at the frontier of coding agents.",
+    "founders": [
+      {
+        "id": "emergent-mukund-jha", "name": "Mukund Jha", "firstName": "Mukund", "lastName": "Jha",
+        "role": "Co-founder & CEO",
+        "education": [],
+        "pastCompanies": [{ "name": "Dunzo", "role": "Co-founder & CTO" }, { "name": "Google", "role": "Intern" }],
+        "highlights": ["Co-founded Dunzo and led its technology for 8+ years"],
+        "sources": ["https://techcrunch.com/?p=3142019", "https://inc42.com/buzz/emergent-bags-23-mn-from-lightspeed-others-to-automate-app-development/"]
+      },
+      {
+        "id": "emergent-madhav-jha", "name": "Madhav Jha", "firstName": "Madhav", "lastName": "Jha",
+        "role": "Co-founder & CTO",
+        "education": [{ "school": "Penn State University", "degree": "PhD Theoretical Computer Science" }],
+        "pastCompanies": [{ "name": "Amazon", "role": "Applied Scientist (SageMaker founding team)" }, { "name": "Sandia National Labs", "role": "von Neumann Fellow" }],
+        "highlights": [],
+        "sources": ["https://techcrunch.com/?p=3142019", "https://yourstory.com/2025/09/funding-vibe-coding-platform-emergent-seriesa-round"]
+      }
+    ],
+    "sources": ["https://inc42.com/buzz/emergent-joins-unicorn-club-after-raising-130-mn-at-1-5-bn-valuation/", "https://ycombinator.com/companies/emergent"]
+  },
+  {
+    "id": "atlan",
+    "name": "Atlan",
+    "website": "https://atlan.com",
+    "domain": "atlan.com",
+    "sectors": ["data", "b2b-saas"],
+    "tags": ["data-catalog", "data-governance", "analytics"],
+    "stage": "growth",
+    "investors": ["Peak XV (Surge)"],
+    "oneLiner": "Active metadata platform: a collaborative workspace for modern data teams.",
+    "techStack": [],
+    "whyWorkHere": "Category leader in data catalogs built from India, with founders who have built data products since college.",
+    "founders": [
+      {
+        "id": "atlan-prukalpa-sankar", "name": "Prukalpa Sankar", "firstName": "Prukalpa", "lastName": "Sankar",
+        "role": "Co-founder",
+        "education": [{ "school": "Nanyang Technological University", "degree": "B.Eng" }],
+        "pastCompanies": [{ "name": "SocialCops", "role": "Co-founder" }],
+        "highlights": ["Co-founded SocialCops, a data-for-good company that worked with the UN and the Government of India"],
+        "sources": ["https://atlan.com/authors/prukalpa-sankar.md", "https://www.ntu.edu.sg/alumni/alumni-stories-news/detail/ntu-bus-ride-led-to-global-data-company"]
+      },
+      {
+        "id": "atlan-varun-banka", "name": "Varun Banka", "firstName": "Varun", "lastName": "Banka",
+        "role": "Co-founder",
+        "education": [{ "school": "Nanyang Technological University" }],
+        "pastCompanies": [{ "name": "SocialCops", "role": "Co-founder" }],
+        "highlights": [],
+        "sources": ["https://www.businesstoday.in/specials/most-powerful-women-2018/story/harvesting-numbers-273260-2020-09-17", "https://techcrunch.com/2019/07/01/atlan-socialcops"]
+      }
+    ],
+    "sources": ["https://surge.peakxv.com/companies/atlan", "https://techcrunch.com/2019/07/01/atlan-socialcops"]
+  },
+  {
+    "id": "sprinto",
+    "name": "Sprinto",
+    "website": "https://sprinto.com",
+    "domain": "sprinto.com",
+    "city": "Bengaluru",
+    "sectors": ["b2b-saas", "security"],
+    "tags": ["compliance", "automation", "soc2"],
+    "stage": "series-b",
+    "founded": 2020,
+    "investors": ["Elevation Capital"],
+    "oneLiner": "Automates security compliance (SOC 2, ISO 27001 and more) for cloud companies.",
+    "techStack": [],
+    "whyWorkHere": "Second-time founders who already built and sold a bootstrapped SaaS company; strong product craft.",
+    "founders": [
+      {
+        "id": "sprinto-girish-redekar", "name": "Girish Redekar", "firstName": "Girish", "lastName": "Redekar",
+        "role": "Co-founder & CEO",
+        "education": [],
+        "pastCompanies": [{ "name": "Recruiterbox", "role": "Co-founder" }],
+        "highlights": ["Bootstrapped Recruiterbox (a hiring/ATS product) to 2,500+ customers before its acquisition"],
+        "sources": ["https://techcrunch.com/2024/04/09/sprinto-funding-security-compliance-management/", "https://sprinto.com/about-us/"]
+      },
+      {
+        "id": "sprinto-raghuveer-kancherla", "name": "Raghuveer Kancherla", "firstName": "Raghuveer", "lastName": "Kancherla",
+        "role": "Co-founder",
+        "education": [],
+        "pastCompanies": [{ "name": "Recruiterbox", "role": "Co-founder" }],
+        "highlights": [],
+        "sources": ["https://techcrunch.com/2024/04/09/sprinto-funding-security-compliance-management/", "https://sprinto.com/about-us/"]
+      }
+    ],
+    "sources": ["https://techcrunch.com/2024/04/09/sprinto-funding-security-compliance-management/", "https://sprinto.com/about-us/"]
+  },
+  {
+    "id": "rocketlane",
+    "name": "Rocketlane",
+    "website": "https://rocketlane.com",
+    "domain": "rocketlane.com",
+    "city": "Chennai",
+    "sectors": ["b2b-saas"],
+    "tags": ["customer-onboarding", "professional-services", "collaboration"],
+    "stage": "unknown",
+    "founded": 2020,
+    "investors": [],
+    "oneLiner": "Customer onboarding and professional-services automation platform for B2B teams.",
+    "techStack": [],
+    "whyWorkHere": "Built by the team behind Konotor (now Freshchat); a Chennai SaaS company in the Freshworks lineage.",
+    "founders": [
+      {
+        "id": "rocketlane-srikrishnan-ganesan", "name": "Srikrishnan Ganesan", "firstName": "Srikrishnan", "lastName": "Ganesan",
+        "role": "Co-founder & CEO",
+        "education": [{ "school": "IIM Bangalore", "degree": "MBA" }],
+        "pastCompanies": [{ "name": "Konotor", "role": "Co-founder" }, { "name": "Freshworks" }],
+        "highlights": ["Co-founded Konotor, acquired by Freshworks in 2015 and relaunched as Freshchat"],
+        "sources": ["https://www.freshworks.com/hrms/startupfounder-building-startup-through-the-pandemic/", "https://wellfound.com/company/rocketlane/people"]
+      }
+    ],
+    "sources": ["https://yourstory.com/2022/02/rocketlane-saas-startup-unified-workspace-brands-slack-gogle-docs", "https://crunchbase.com/organization/rocketlane"]
+  },
+  {
+    "id": "zluri",
+    "name": "Zluri",
+    "website": "https://zluri.com",
+    "domain": "zluri.com",
+    "city": "Bengaluru",
+    "sectors": ["b2b-saas", "security"],
+    "tags": ["saas-management", "identity-governance"],
+    "stage": "unknown",
+    "founded": 2020,
+    "investors": ["Lightspeed", "Kalaari Capital"],
+    "oneLiner": "SaaS management and identity-governance platform for IT teams.",
+    "techStack": [],
+    "whyWorkHere": "Three co-founders who worked together for years at KNOLSKAPE; enterprise SaaS selling globally from Bengaluru.",
+    "founders": [
+      {
+        "id": "zluri-sethu-meenakshisundaram", "name": "Sethu Meenakshisundaram", "firstName": "Sethu", "lastName": "Meenakshisundaram",
+        "role": "Co-founder & CEO", "education": [],
+        "pastCompanies": [{ "name": "KNOLSKAPE" }, { "name": "Avaya" }],
+        "highlights": ["10+ years in sales before founding Zluri"],
+        "sources": ["https://aifounders.transistor.fm/s1/4/transcript", "https://kalaari.com/?p=13667"]
+      },
+      {
+        "id": "zluri-ritish-reddy", "name": "Ritish Reddy", "firstName": "Ritish", "lastName": "Reddy",
+        "role": "Co-founder", "education": [],
+        "pastCompanies": [{ "name": "KNOLSKAPE", "role": "Founding team" }],
+        "highlights": [],
+        "sources": ["https://kalaari.com/?p=13667"]
+      },
+      {
+        "id": "zluri-chaithanya-yambari", "name": "Chaithanya Yambari", "firstName": "Chaithanya", "lastName": "Yambari",
+        "role": "Co-founder & CTO", "education": [],
+        "pastCompanies": [{ "name": "KNOLSKAPE" }],
+        "highlights": [],
+        "sources": ["https://kalaari.com/?p=13667"]
+      }
+    ],
+    "sources": ["https://kalaari.com/?p=13667", "https://lsvp.com/?p=8808"]
+  },
+  {
+    "id": "spotdraft",
+    "name": "SpotDraft",
+    "website": "https://spotdraft.com",
+    "domain": "spotdraft.com",
+    "sectors": ["legaltech", "b2b-saas", "ai"],
+    "tags": ["contracts", "clm", "ai"],
+    "stage": "series-b",
+    "founded": 2017,
+    "investors": ["Vertex Growth", "Trident Growth Partners"],
+    "oneLiner": "AI-powered contract lifecycle management for in-house legal teams.",
+    "techStack": [],
+    "whyWorkHere": "Profitable legal-tech SaaS applying AI to a large, document-heavy workflow.",
+    "founders": [
+      {
+        "id": "spotdraft-shashank-bijapur", "name": "Shashank Bijapur", "firstName": "Shashank", "lastName": "Bijapur",
+        "role": "Co-founder & CEO",
+        "education": [{ "school": "Harvard Law School", "degree": "LL.M." }],
+        "pastCompanies": [{ "name": "White & Case", "role": "Corporate lawyer" }],
+        "highlights": ["Former corporate lawyer in New York"],
+        "sources": ["https://www.naspers.com/our-insights/portfolio-stories/2023/meet-spotdraft", "https://pulse2.com/spotdraft-profile-shashank-bijapur-interview/amp/"]
+      },
+      {
+        "id": "spotdraft-madhav-bhagat", "name": "Madhav Bhagat", "firstName": "Madhav", "lastName": "Bhagat",
+        "role": "Co-founder & CTO",
+        "education": [{ "school": "Carnegie Mellon University", "degree": "Computer Science" }],
+        "pastCompanies": [{ "name": "Google" }],
+        "highlights": [],
+        "sources": ["https://www.naspers.com/our-insights/portfolio-stories/2023/meet-spotdraft"]
+      },
+      {
+        "id": "spotdraft-rohith-salim", "name": "Rohith Salim", "firstName": "Rohith", "lastName": "Salim",
+        "role": "Co-founder",
+        "education": [{ "school": "Carnegie Mellon University" }],
+        "pastCompanies": [],
+        "highlights": [],
+        "sources": ["https://www.naspers.com/our-insights/portfolio-stories/2023/meet-spotdraft"]
+      }
+    ],
+    "sources": ["https://techcrunch.com/2023/03/02/spotdraft-shows-contract-lifecycle-management-is-still-profitable-raises-26m", "https://www.spotdraft.com/aboutus"]
+  },
+  {
+    "id": "hasura",
+    "name": "Hasura",
+    "website": "https://hasura.io",
+    "domain": "hasura.io",
+    "city": "Bengaluru",
+    "sectors": ["devtools", "data"],
+    "tags": ["open-source", "graphql", "apis", "databases"],
+    "stage": "growth",
+    "investors": [],
+    "oneLiner": "Instant GraphQL and data APIs on top of your databases.",
+    "techStack": ["Haskell", "Rust", "TypeScript", "PostgreSQL", "GraphQL"],
+    "whyWorkHere": "An Indian open-source infra company with 100M+ downloads; serious database and API engineering.",
+    "founders": [
+      {
+        "id": "hasura-tanmai-gopal", "name": "Tanmai Gopal", "firstName": "Tanmai", "lastName": "Gopal",
+        "role": "Co-founder & CEO",
+        "education": [{ "school": "IIT Madras", "degree": "Dual degree, Computer Science" }],
+        "pastCompanies": [],
+        "highlights": ["Created and taught IIT Madras's Introduction to Modern Application Development course", "Ran a consulting firm helping enterprises move to cloud-native architectures"],
+        "sources": ["https://acr.iitm.ac.in/iitm_in_news/iit-madras-alumnus-and-techie-tanmai-gopal-on-launching-hasura-as-an-open-source-engine-reaching-100m-downloads-in-two-years", "https://hasura.io/blog/hasura-year-one-50def1cc7b73"]
+      },
+      {
+        "id": "hasura-rajoshi-ghosh", "name": "Rajoshi Ghosh", "firstName": "Rajoshi", "lastName": "Ghosh",
+        "role": "Co-founder",
+        "education": [{ "school": "National University of Singapore", "degree": "Computational Biology" }],
+        "pastCompanies": [],
+        "highlights": ["Started her career in research"],
+        "sources": ["https://india.entrepreneur.com/en-in/technology/revolutionising-access-to-instant-and-secure-data/363824"]
+      }
+    ],
+    "sources": ["https://yourstory.com/2016/10/hasura-tech30/", "https://hasura.io/blog/hasura-year-one-50def1cc7b73"]
+  },
+  {
+    "id": "sarvam",
+    "name": "Sarvam AI",
+    "website": "https://www.sarvam.ai",
+    "domain": "sarvam.ai",
+    "city": "Bengaluru",
+    "sectors": ["ai"],
+    "tags": ["llm", "indic-languages", "speech", "sovereign-ai"],
+    "stage": "series-a",
+    "founded": 2023,
+    "investors": ["Lightspeed", "Khosla Ventures", "Peak XV"],
+    "oneLiner": "Full-stack generative AI for India: models for Indian languages, speech and agents.",
+    "techStack": ["Python"],
+    "whyWorkHere": "Building India's sovereign AI stack; research-grade founders from AI4Bharat.",
+    "founders": [
+      {
+        "id": "sarvam-vivek-raghavan", "name": "Vivek Raghavan", "firstName": "Vivek", "lastName": "Raghavan",
+        "role": "Co-founder",
+        "education": [{ "school": "IIT Delhi" }, { "school": "Carnegie Mellon University", "degree": "PhD Electrical & Computer Engineering" }],
+        "pastCompanies": [{ "name": "AI4Bharat" }],
+        "highlights": [],
+        "sources": ["https://www.business-standard.com/companies/start-ups/sarvam-ai-story-history-founders-pratyush-kumar-vivek-raghavan-126021900804_1.html", "https://techcrunch.com/2023/12/06/indias-sarvam-ai-raises-41-million-from-lightspeed-khosla-peak-xv"]
+      },
+      {
+        "id": "sarvam-pratyush-kumar", "name": "Pratyush Kumar", "firstName": "Pratyush", "lastName": "Kumar",
+        "role": "Co-founder & CEO",
+        "education": [{ "school": "IIT Bombay", "degree": "B.Tech" }, { "school": "ETH Zurich", "degree": "PhD" }],
+        "pastCompanies": [{ "name": "Microsoft Research" }, { "name": "IBM Research" }, { "name": "AI4Bharat", "role": "Co-founder" }],
+        "highlights": [],
+        "sources": ["https://www.businesstoday.in/technology/news/story/meet-the-minds-behind-sarvam-ai-how-pratyush-kumar-and-vivek-raghavan-are-building-indias-sovereign-ai-stack-515472-2026-02-10", "https://www.digit.in/news/general/who-is-pratyush-kumar-how-sarvam-ai-is-outpacing-google-gemini-and-chatgpt-in-india-under-his-leadership.html"]
+      }
+    ],
+    "sources": ["https://www.sarvam.ai/about-us", "https://techcrunch.com/2023/12/06/indias-sarvam-ai-raises-41-million-from-lightspeed-khosla-peak-xv"]
+  },
+  {
+    "id": "smallest-ai",
+    "name": "Smallest.ai",
+    "website": "https://smallest.ai",
+    "domain": "smallest.ai",
+    "sectors": ["ai"],
+    "tags": ["voice-ai", "small-models", "speech"],
+    "stage": "series-a",
+    "investors": ["Seligman Ventures", "Sierra Ventures", "3one4 Capital", "Better Capital"],
+    "oneLiner": "Enterprise voice AI built on small, low-latency speech models.",
+    "techStack": ["Python"],
+    "whyWorkHere": "A lean team training its own speech models; raised $21M+ in nine months.",
+    "founders": [
+      {
+        "id": "smallest-sudarshan-kamath", "name": "Sudarshan Kamath", "firstName": "Sudarshan", "lastName": "Kamath",
+        "role": "Founder & CEO", "education": [], "pastCompanies": [],
+        "highlights": ["Bootstrapped the company early, working from bedrooms and cafes"],
+        "sources": ["https://inc42.com/company/smallest-ai/people/", "https://india.entrepreneur.com/business-news/smallest-ai-raises-usd-13-mn-in-series-a-funding-led-by-seligman-ventures"]
+      },
+      {
+        "id": "smallest-akshat-mandloi", "name": "Akshat Mandloi", "firstName": "Akshat", "lastName": "Mandloi",
+        "role": "Co-founder", "education": [], "pastCompanies": [],
+        "highlights": [],
+        "sources": ["https://inc42.com/company/smallest-ai/people/"]
+      }
+    ],
+    "sources": ["https://india.entrepreneur.com/business-news/smallest-ai-raises-usd-13-mn-in-series-a-funding-led-by-seligman-ventures", "https://yourstory.com/2025/10/saas-startup-smallestai-secures-8m-in-seed-funding-sierra-ventures"]
+  },
+  {
+    "id": "bolna",
+    "name": "Bolna",
+    "website": "https://bolna.ai",
+    "domain": "bolna.ai",
+    "city": "Bengaluru",
+    "sectors": ["ai"],
+    "tags": ["voice-ai", "orchestration", "indic-languages"],
+    "stage": "seed",
+    "founded": 2024,
+    "investors": ["General Catalyst", "Y Combinator"],
+    "oneLiner": "Voice-AI orchestration platform for enterprises, across Indian languages.",
+    "techStack": ["Python"],
+    "hiringUrl": "https://www.ycombinator.com/companies/bolna-ai/jobs",
+    "whyWorkHere": "Small (about 20 people), profitable YC company; engineers own large parts of the stack.",
+    "founders": [
+      {
+        "id": "bolna-maitreya-wagh", "name": "Maitreya Wagh", "firstName": "Maitreya", "lastName": "Wagh",
+        "role": "Co-founder & CEO",
+        "education": [{ "school": "IIT Delhi" }],
+        "pastCompanies": [{ "name": "Bain & Company" }, { "name": "Probo", "role": "Founder's office" }],
+        "highlights": ["YC rejected Bolna five times before accepting it into F25"],
+        "sources": ["https://yourstory.com/2025/11/bengaluru-startup-bolna-ai-voice-infrastructure-enterprises-indian-languages", "https://techcrunch.com/2026/01/20/bolna-nabs-6-3-million-from-general-catalyst-for-its-india-focused-voice-orchestration-platform/"]
+      },
+      {
+        "id": "bolna-prateek-sachan", "name": "Prateek Sachan", "firstName": "Prateek", "lastName": "Sachan",
+        "role": "Co-founder & CTO",
+        "education": [{ "school": "IIT Delhi" }],
+        "pastCompanies": [{ "name": "Zomato" }, { "name": "Tata 1mg" }, { "name": "BrowserStack" }, { "name": "Atlassian" }],
+        "highlights": [],
+        "sources": ["https://www.ycombinator.com/companies/bolna-ai", "https://inc42.com/startups/how-bolna-ai-is-helping-enterprises-to-win-the-voice-ai-race/"]
+      }
+    ],
+    "sources": ["https://www.ycombinator.com/companies/bolna-ai", "https://techcrunch.com/2026/01/20/bolna-nabs-6-3-million-from-general-catalyst-for-its-india-focused-voice-orchestration-platform/"]
+  },
+  {
+    "id": "appsmith",
+    "name": "Appsmith",
+    "website": "https://www.appsmith.com",
+    "domain": "appsmith.com",
+    "city": "Bengaluru",
+    "sectors": ["devtools", "b2b-saas"],
+    "tags": ["open-source", "low-code", "internal-tools"],
+    "stage": "unknown",
+    "founded": 2019,
+    "investors": [],
+    "oneLiner": "Open-source low-code platform for building internal tools and admin panels.",
+    "techStack": ["Java", "Spring", "TypeScript", "React"],
+    "whyWorkHere": "Open-source internal-tools platform; founders are repeat entrepreneurs with two exits.",
+    "founders": [
+      {
+        "id": "appsmith-abhishek-nayak", "name": "Abhishek Nayak", "firstName": "Abhishek", "lastName": "Nayak",
+        "role": "Co-founder & CEO", "education": [],
+        "pastCompanies": [{ "name": "Accel", "role": "Entrepreneur in Residence" }, { "name": "Gharpay", "role": "Co-founder" }, { "name": "Clink", "role": "Founder" }],
+        "highlights": ["Earlier startups Gharpay (acquired by Delhivery) and Clink (sold to Ezetap)"],
+        "sources": ["https://www.sacra.com/research/abhishek-nayak-appsmith-open-source-internal-tools", "https://wellfound.com/company/appsmith/people"]
+      },
+      {
+        "id": "appsmith-arpit-mohan", "name": "Arpit Mohan", "firstName": "Arpit", "lastName": "Mohan",
+        "role": "Co-founder & CTO", "education": [],
+        "pastCompanies": [{ "name": "Gharpay", "role": "Co-founder" }],
+        "highlights": ["Backend engineer who started out building soccer-playing robots"],
+        "sources": ["https://podcasts.mongodb.com/public/115/The-MongoDB-Podcast-b02cf624/db9af050", "https://wellfound.com/company/appsmith/people"]
+      },
+      {
+        "id": "appsmith-nikhil-nandagopal", "name": "Nikhil Nandagopal", "firstName": "Nikhil", "lastName": "Nandagopal",
+        "role": "Co-founder & CPO", "education": [], "pastCompanies": [],
+        "highlights": ["Front-end engineer by background"],
+        "sources": ["https://buzzsprout.com/2055750/12489145-open-source-developer-retention-community-over-revenue-w-appsmith-founder-nikhil-nandagopal"]
+      }
+    ],
+    "sources": ["https://sacra.com/q/what-was-the-thesis-behind-starting-appsmith-and-what-inspired-the-founders-to-create-the-platform/"]
+  },
+  {
+    "id": "tooljet",
+    "name": "ToolJet",
+    "website": "https://www.tooljet.ai",
+    "domain": "tooljet.com",
+    "sectors": ["devtools", "b2b-saas"],
+    "tags": ["open-source", "low-code", "internal-tools"],
+    "stage": "seed",
+    "founded": 2021,
+    "investors": ["Nexus Venture Partners", "M12 (Microsoft)", "GitHub Fund"],
+    "oneLiner": "Open-source low-code platform for building internal business apps.",
+    "techStack": ["TypeScript", "Node.js", "NestJS", "React", "PostgreSQL"],
+    "whyWorkHere": "Started by a single developer in 2021 and grew into a widely used open-source project; backed by Microsoft's M12 and GitHub.",
+    "founders": [
+      {
+        "id": "tooljet-navaneeth-pk", "name": "Navaneeth PK", "firstName": "Navaneeth", "lastName": "PK",
+        "role": "Founder & CEO", "education": [],
+        "pastCompanies": [{ "name": "Freshworks" }, { "name": "BigBinary" }, { "name": "MobioPush", "role": "Co-founder" }],
+        "highlights": ["Started ToolJet alone in April 2021"],
+        "sources": ["https://opensource.com/article/22/10/tooljet-open-source-journey", "https://echai.ventures/speakers/navaneeth-pk"]
+      }
+    ],
+    "sources": ["https://india.entrepreneur.com/finance/tooljet-raises-15-million-in-seed-funding/412719", "https://india.entrepreneur.com/news-and-trends/tooljet-raises-investment-from-microsofts-m12-fund-and/455909"]
+  },
+  {
+    "id": "hoppscotch",
+    "name": "Hoppscotch",
+    "website": "https://hoppscotch.io",
+    "domain": "hoppscotch.io",
+    "city": "Kochi",
+    "sectors": ["devtools"],
+    "tags": ["open-source", "api-testing", "apis"],
+    "stage": "seed",
+    "founded": 2019,
+    "investors": ["OSS Capital", "Automattic"],
+    "oneLiner": "Open-source API development ecosystem (a lightweight alternative to Postman).",
+    "techStack": ["TypeScript", "Vue", "NestJS", "PostgreSQL"],
+    "whyWorkHere": "Began as a side project and became one of GitHub's most popular devtools; small team, huge reach.",
+    "founders": [
+      {
+        "id": "hoppscotch-liyas-thomas", "name": "Liyas Thomas", "firstName": "Liyas", "lastName": "Thomas",
+        "role": "Founder", "education": [], "pastCompanies": [],
+        "highlights": ["Built the first version (Postwoman) because existing API tools were too heavy for his low-end PC"],
+        "sources": ["https://dev.to/liyasthomas/how-hoppscotch-is-building-an-open-source-api-development-ecosystem-5cl7", "https://forum.fossunited.org/t/in-conversation-with-liyas-thomas-author-of-hoppscotch/556"]
+      },
+      {
+        "id": "hoppscotch-andrew-bastin", "name": "Andrew Bastin", "firstName": "Andrew", "lastName": "Bastin",
+        "role": "Co-founder", "education": [], "pastCompanies": [], "highlights": [],
+        "sources": ["https://venturebeat.com/business/how-hoppscotch-is-building-an-open-source-api-development-ecosystem"]
+      }
+    ],
+    "sources": ["https://venturebeat.com/business/how-hoppscotch-is-building-an-open-source-api-development-ecosystem", "https://company.hoppscotch.io/about"]
+  },
+  {
+    "id": "jar",
+    "name": "Jar",
+    "website": "https://www.myjar.app",
+    "domain": "myjar.app",
+    "city": "Bengaluru",
+    "sectors": ["fintech", "consumer"],
+    "tags": ["savings", "digital-gold"],
+    "stage": "unknown",
+    "founded": 2021,
+    "investors": [],
+    "oneLiner": "Daily-savings app that helps Middle India save in digital gold.",
+    "techStack": [],
+    "whyWorkHere": "Consumer fintech at massive scale, focused on Middle India.",
+    "founders": [
+      {
+        "id": "jar-nishchay-ag", "name": "Nishchay AG", "firstName": "Nishchay", "lastName": "AG",
+        "role": "Co-founder & CEO", "education": [], "pastCompanies": [], "highlights": [],
+        "sources": ["https://india.entrepreneur.com/entrepreneurs/from-survival-to-simplifying-savings"]
+      },
+      {
+        "id": "jar-misbah-ashraf", "name": "Misbah Ashraf", "firstName": "Misbah", "lastName": "Ashraf",
+        "role": "Co-founder & CPO",
+        "education": [{ "school": "Amity University Noida", "degree": "Computer Science" }],
+        "pastCompanies": [{ "name": "Marsplay", "role": "Founder" }],
+        "highlights": [],
+        "sources": ["https://india.entrepreneur.com/entrepreneurs/from-survival-to-simplifying-savings", "https://www.crunchbase.com/person/misbah-ashraf"]
+      }
+    ],
+    "sources": ["https://india.entrepreneur.com/entrepreneurs/from-survival-to-simplifying-savings"]
+  },
+  {
+    "id": "fampay",
+    "name": "FamPay",
+    "website": "https://fampay.in",
+    "domain": "fampay.in",
+    "city": "Bengaluru",
+    "sectors": ["fintech", "consumer"],
+    "tags": ["payments", "teens", "neobank"],
+    "stage": "series-a",
+    "founded": 2019,
+    "investors": ["Y Combinator", "Sequoia India", "Elevation Capital", "Venture Highway"],
+    "oneLiner": "Payments app and card for teenagers in India.",
+    "techStack": [],
+    "whyWorkHere": "Founded by students while still in college; Gen-Z consumer fintech backed by YC and Sequoia.",
+    "founders": [
+      {
+        "id": "fampay-sambhav-jain", "name": "Sambhav Jain", "firstName": "Sambhav", "lastName": "Jain",
+        "role": "Co-founder",
+        "education": [{ "school": "IIT Roorkee" }],
+        "pastCompanies": [{ "name": "Hotstar" }, { "name": "Rivigo", "role": "Intern" }],
+        "highlights": ["Started FamPay while still in college"],
+        "sources": ["https://yourstory.com/2020/08/fintech-startup-fampay-iit-roorkee-alumni", "https://techcrunch.com/2021/06/15/fampay-a-fintech-aimed-at-teens-in-india-raises-38-million"]
+      },
+      {
+        "id": "fampay-kush-taneja", "name": "Kush Taneja", "firstName": "Kush", "lastName": "Taneja",
+        "role": "Co-founder",
+        "education": [{ "school": "IIT Roorkee" }],
+        "pastCompanies": [{ "name": "ShareChat" }],
+        "highlights": ["Started FamPay while still in college"],
+        "sources": ["https://yourstory.com/2020/08/fintech-startup-fampay-iit-roorkee-alumni", "https://techcrunch.com/2021/06/15/fampay-a-fintech-aimed-at-teens-in-india-raises-38-million"]
+      }
+    ],
+    "sources": ["https://techcrunch.com/2021/06/15/fampay-a-fintech-aimed-at-teens-in-india-raises-38-million", "https://ycombinator.com/companies/fampay"]
+  },
+  {
+    "id": "pixxel",
+    "name": "Pixxel",
+    "website": "https://www.pixxel.space",
+    "domain": "pixxel.space",
+    "city": "Bengaluru",
+    "sectors": ["spacetech", "deeptech"],
+    "tags": ["satellites", "hyperspectral-imaging", "earth-observation"],
+    "stage": "series-b",
+    "founded": 2019,
+    "investors": ["Google", "Lightspeed", "Blume Ventures", "M&G Catalyst"],
+    "oneLiner": "Hyperspectral satellite constellation and earth-observation data platform.",
+    "techStack": [],
+    "whyWorkHere": "Founded by BITS Pilani students in their final year; now runs its own satellites. Hard-tech with a data-platform layer.",
+    "founders": [
+      {
+        "id": "pixxel-awais-ahmed", "name": "Awais Ahmed", "firstName": "Awais", "lastName": "Ahmed",
+        "role": "Co-founder & CEO",
+        "education": [{ "school": "BITS Pilani" }],
+        "pastCompanies": [],
+        "highlights": ["Started Pixxel in his final year of undergrad"],
+        "sources": ["https://inc42.com/features/with-25-mn-funding-pixxel-aims-to-build-highest-resolution-hyperspectral-imagery-of-the-earth/", "https://wikipedia.com/wiki/Pixxel"]
+      },
+      {
+        "id": "pixxel-kshitij-khandelwal", "name": "Kshitij Khandelwal", "firstName": "Kshitij", "lastName": "Khandelwal",
+        "role": "Co-founder & CTO",
+        "education": [{ "school": "BITS Pilani" }],
+        "pastCompanies": [],
+        "highlights": ["Started Pixxel in his final year of undergrad"],
+        "sources": ["https://wikipedia.com/wiki/Pixxel"]
+      }
+    ],
+    "sources": ["https://yourstory.com/2024/12/space-tech-startup-pixxel-secures-24-million-funding", "https://wikipedia.com/wiki/Pixxel"]
+  },
+  {
+    "id": "unstop",
+    "name": "Unstop",
+    "website": "https://unstop.com",
+    "domain": "unstop.com",
+    "sectors": ["hrtech", "edtech", "consumer"],
+    "tags": ["hiring", "careers", "students", "competitions"],
+    "stage": "unknown",
+    "founded": 2019,
+    "investors": [],
+    "oneLiner": "Platform where students and early-career talent compete, learn and get hired.",
+    "techStack": [],
+    "whyWorkHere": "Large student-hiring community; the same careers and hiring space Proofr works in.",
+    "founders": [
+      {
+        "id": "unstop-ankit-aggarwal", "name": "Ankit Aggarwal", "firstName": "Ankit", "lastName": "Aggarwal",
+        "role": "Founder & CEO",
+        "education": [{ "school": "IMT Ghaziabad", "degree": "MBA" }],
+        "pastCompanies": [{ "name": "Deloitte" }, { "name": "Sapient" }, { "name": "Teach For India" }, { "name": "Crownit", "role": "Operations head" }],
+        "highlights": ["Turned his competitions blog (Dare2Compete) into Unstop"],
+        "sources": ["https://zee5.com/articles/imt-ghaziabad-graduate-quits-his-job-at-deloitte-to-turn-his-blog-into-a-multi-million-dollar-business-unstop", "https://thebetterindia.com/311500/ankit-agarwal-from-delhi-starts-unstop-learning-hiring-platform-tech-startup-shark-tank"]
+      }
+    ],
+    "sources": ["https://unstop.com/about/amp", "https://inc42.com/startups/how-this-startup-is-blending-naukri-linkedin-playbooks-to-transform-indias-job-market"]
+  },
+  {
+    "id": "atomicwork",
+    "name": "Atomicwork",
+    "website": "https://www.atomicwork.com",
+    "domain": "atomicwork.com",
+    "city": "Bengaluru",
+    "sectors": ["ai", "b2b-saas"],
+    "tags": ["itsm", "ai-agents", "enterprise"],
+    "stage": "series-a",
+    "founded": 2022,
+    "investors": ["Khosla Ventures", "Z47 (Matrix Partners India)", "Blume Ventures"],
+    "oneLiner": "AI-native service management: an alternative to ServiceNow for IT and employee support.",
+    "techStack": [],
+    "whyWorkHere": "Founded by Freshworks founding-team members and a founder with a previous exit (Minjar to Nutanix).",
+    "founders": [
+      {
+        "id": "atomicwork-vijay-rayapati", "name": "Vijay Rayapati", "firstName": "Vijay", "lastName": "Rayapati",
+        "role": "Co-founder & CEO", "education": [],
+        "pastCompanies": [{ "name": "Minjar", "role": "Founder" }, { "name": "Nutanix", "role": "GM" }, { "name": "Freshworks" }, { "name": "Zoho" }],
+        "highlights": ["Sold Minjar to Nutanix"],
+        "sources": ["https://inc42.com/buzz/minjar-founders-new-ai-startup-bags-11-mn-to-help-enterprises-automate-workfl", "https://www.atomicwork.com/blog/atomicwork-founding-team"]
+      },
+      {
+        "id": "atomicwork-kiran-darisi", "name": "Kiran Darisi", "firstName": "Kiran", "lastName": "Darisi",
+        "role": "Co-founder & CTO", "education": [],
+        "pastCompanies": [{ "name": "Freshworks", "role": "Founding team" }],
+        "highlights": [],
+        "sources": ["https://atomicwork.com/company/about", "https://techcrunch.com/2025/01/28/atomicwork-gets-backing-from-khosla-for-its-ai-alternative-to-old-school-it-software-like-servicenow"]
+      },
+      {
+        "id": "atomicwork-parsuram-vijayasankar", "name": "Parsuram Vijayasankar", "firstName": "Parsuram", "lastName": "Vijayasankar",
+        "role": "Co-founder, Product & Design", "education": [],
+        "pastCompanies": [{ "name": "Freshworks", "role": "Founding team" }, { "name": "Zoho" }],
+        "highlights": [],
+        "sources": ["https://atomicwork.com/company/about", "https://www.atomicwork.com/blog/atomicwork-founding-team"]
+      }
+    ],
+    "sources": ["https://techcrunch.com/2025/01/28/atomicwork-gets-backing-from-khosla-for-its-ai-alternative-to-old-school-it-software-like-servicenow", "https://india.entrepreneur.com/news-and-trends/khosla-ventures-and-z47-lead-usd-25-mn-investment-in-b2b/486267"]
+  },
+  {
+    "id": "ultrahuman",
+    "name": "Ultrahuman",
+    "website": "https://www.ultrahuman.com",
+    "domain": "ultrahuman.com",
+    "city": "Bengaluru",
+    "sectors": ["healthtech", "consumer", "hardware"],
+    "tags": ["wearables", "metabolic-health", "smart-ring"],
+    "stage": "series-b",
+    "investors": [],
+    "oneLiner": "Health wearables (the Ultrahuman Ring and metabolic tracking) with a data platform.",
+    "techStack": [],
+    "whyWorkHere": "Indian hardware and software brand competing globally in wearables.",
+    "founders": [
+      {
+        "id": "ultrahuman-mohit-kumar", "name": "Mohit Kumar", "firstName": "Mohit", "lastName": "Kumar",
+        "role": "Co-founder & CEO", "education": [],
+        "pastCompanies": [{ "name": "Runnr", "role": "Co-founder & CEO" }, { "name": "Zomato", "role": "Led global delivery" }, { "name": "Ola", "role": "Senior Product Manager" }, { "name": "HolidayIQ", "role": "Lead Engineer" }],
+        "highlights": ["Co-founded Runnr, acquired by Zomato in 2017"],
+        "sources": ["https://inc42.com/company/ultrahuman/people/", "https://bsppd.business-standard.com/article/technology/how-a-brazilian-jiu-jitsu-buff-and-a-biohacker-built-fitness-biz-ultrahuman-122070501358_1.html"]
+      },
+      {
+        "id": "ultrahuman-vatsal-singhal", "name": "Vatsal Singhal", "firstName": "Vatsal", "lastName": "Singhal",
+        "role": "Co-founder", "education": [],
+        "pastCompanies": [{ "name": "Runnr", "role": "Co-founder" }],
+        "highlights": [],
+        "sources": ["https://tryterra.co/authors/vatsal-singhal", "https://bsppd.business-standard.com/article/technology/how-a-brazilian-jiu-jitsu-buff-and-a-biohacker-built-fitness-biz-ultrahuman-122070501358_1.html"]
+      }
+    ],
+    "sources": ["https://www.entrepreneur.com/en-in/finance/ultrahuman-raises-175-mn-series-b-funding/380422"]
+  },
+  {
+    "id": "plum",
+    "name": "Plum",
+    "website": "https://www.plumhq.com",
+    "domain": "plumhq.com",
+    "city": "Bengaluru",
+    "sectors": ["insurtech", "fintech", "b2b-saas"],
+    "tags": ["health-insurance", "employee-benefits"],
+    "stage": "unknown",
+    "founded": 2019,
+    "investors": ["Tiger Global", "Peak XV (Surge)"],
+    "oneLiner": "Group health insurance and employee benefits for Indian companies and startups.",
+    "techStack": [],
+    "whyWorkHere": "Serves the startup ecosystem directly; insurance as a product problem.",
+    "founders": [
+      {
+        "id": "plum-abhishek-poddar", "name": "Abhishek Poddar", "firstName": "Abhishek", "lastName": "Poddar",
+        "role": "Co-founder & CEO", "education": [], "pastCompanies": [], "highlights": [],
+        "sources": ["https://dealroom.co/companies/plumhq/", "https://plumhq.com/about"]
+      },
+      {
+        "id": "plum-saurabh-arora", "name": "Saurabh Arora", "firstName": "Saurabh", "lastName": "Arora",
+        "role": "Co-founder", "education": [], "pastCompanies": [], "highlights": [],
+        "sources": ["https://dealroom.co/companies/plumhq/", "https://plumhq.com/about"]
+      }
+    ],
+    "sources": ["https://dealroom.co/companies/plumhq/", "https://surge.peakxv.com/companies/plum"]
+  },
+  {
+    "id": "dodo-payments",
+    "name": "Dodo Payments",
+    "website": "https://dodopayments.com",
+    "domain": "dodopayments.com",
+    "sectors": ["fintech", "devtools"],
+    "tags": ["payments", "merchant-of-record", "cross-border"],
+    "stage": "seed",
+    "investors": ["Antler", "9Unicorns", "Venture Catalysts"],
+    "oneLiner": "Merchant-of-record payments and billing for global digital products sold from India.",
+    "techStack": [],
+    "whyWorkHere": "Early-stage payments infra; a small team where everyone ships.",
+    "founders": [
+      {
+        "id": "dodo-rishabh-goel", "name": "Rishabh Goel", "firstName": "Rishabh", "lastName": "Goel",
+        "role": "Founder & CEO", "education": [], "pastCompanies": [], "highlights": [],
+        "sources": ["https://dodopayments.com/vi/about", "https://dodopayments.com/blogs/dodo-payments-raises-1-1m-to-simplify-global-payments"]
+      },
+      {
+        "id": "dodo-ayush-agarwal", "name": "Ayush Agarwal", "firstName": "Ayush", "lastName": "Agarwal",
+        "role": "Founder & CPTO", "education": [],
+        "pastCompanies": [{ "name": "Tournafest", "role": "Founder" }],
+        "highlights": ["Ran the gaming platform Tournafest before Dodo"],
+        "sources": ["https://dodopayments.com/vi/about", "https://dodopayments.com/blogs/dodo-payments-raises-1-1m-to-simplify-global-payments"]
+      }
+    ],
+    "sources": ["https://dodopayments.com/blogs/dodo-payments-raises-1-1m-to-simplify-global-payments", "https://www.outlookbusiness.com/start-up/news/cross-border-payments-startup-dodo-lands-11m-in-pre-seed-round-led-by-antler-9unicorns"]
+  },
+  {
+    "id": "skyroot",
+    "name": "Skyroot Aerospace",
+    "website": "https://skyroot.in",
+    "domain": "skyroot.in",
+    "city": "Hyderabad",
+    "sectors": ["spacetech", "deeptech"],
+    "tags": ["launch-vehicles", "rockets"],
+    "stage": "unknown",
+    "founded": 2018,
+    "investors": [],
+    "oneLiner": "Private launch-vehicle company building the Vikram series of orbital rockets.",
+    "techStack": [],
+    "whyWorkHere": "India's leading private rocket company, founded by ex-ISRO engineers.",
+    "founders": [
+      {
+        "id": "skyroot-pawan-kumar-chandana", "name": "Pawan Kumar Chandana", "firstName": "Pawan", "lastName": "Chandana",
+        "role": "Co-founder & CEO",
+        "education": [{ "school": "IIT Kharagpur", "degree": "Dual degree, Mechanical Engineering" }],
+        "pastCompanies": [{ "name": "ISRO", "role": "Vikram Sarabhai Space Centre (GSLV Mk III)" }],
+        "highlights": [],
+        "sources": ["https://en.wikipedia.org/wiki/Skyroot_Aerospace", "https://www.outlookbusiness.com/news/pawan-chandana-the-iit-graduate-who-left-isro-to-build-indias-first-private-orbital-rocket"]
+      },
+      {
+        "id": "skyroot-naga-bharath-daka", "name": "Naga Bharath Daka", "firstName": "Bharath", "lastName": "Daka",
+        "role": "Co-founder & COO",
+        "education": [{ "school": "IIT Madras", "degree": "Electrical Engineering" }],
+        "pastCompanies": [{ "name": "ISRO", "role": "Flight computer engineer" }, { "name": "Xilinx" }],
+        "highlights": [],
+        "sources": ["https://yourstory.com/2019/07/space-tech-startup-skyroot-aerospace-isro-launch-vehicle", "https://www.deccanchronicle.com/tabloid/hyderabad-chronicle/indias-rocket-boys-1973060"]
+      }
+    ],
+    "sources": ["https://skyroot.in/about.html", "https://en.wikipedia.org/wiki/Skyroot_Aerospace"]
+  }
+]
