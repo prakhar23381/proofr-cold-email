@@ -4,8 +4,12 @@ import type { Founder, Match, ProfileFacts, Reason, Startup } from "../types";
 export type Tone = "warm" | "direct" | "formal";
 export type Length = "short" | "standard";
 
+export type Segment = { text: string; from?: "you" | "founder" | "startup" | "shared"; fact?: string };
+
 export type Draft = {
   subject: string;
+  /** The body as paragraphs of sentences, each tagged with the fact it came from (for highlighting) */
+  paragraphs: Segment[][];
   subjects: string[];
   body: string;
   /** Every fact the email relies on, with where it came from. Nothing else is claimed. */
@@ -51,20 +55,21 @@ export function composeEmail(p: ProfileFacts, s: Startup, f: Founder, m: Match, 
       : `I came across ${s.name} while researching Indian ${sector} startups, and I like what you're building: ${lowerFirst(s.oneLiner.replace(/\.$/, ""))}.`;
   facts.push({ fact: s.oneLiner, from: "startup" });
 
-  const lines: string[] = [];
+  type Seg = Segment;
+  const lines: Seg[] = [];
   if (hook) {
-    lines.push(hook.sentence);
+    lines.push({ text: hook.sentence, from: "shared", fact: hook.label });
     facts.push({ fact: hook.label, from: "shared" });
   }
-  lines.push(intro);
-  if (length === "standard" || !hook) lines.push(why);
+  lines.push({ text: intro, from: "you", fact: [school ? `${school.canonical}${school.year ? `, class of ${school.year}` : ""}` : "", p.headline].filter(Boolean).join(" · ") });
+  if (length === "standard" || !hook) lines.push({ text: why, from: "startup", fact: `${s.name}: ${s.oneLiner}` });
   for (const r of rest) {
-    lines.push(r.sentence);
+    lines.push({ text: r.sentence, from: "shared", fact: r.label });
     facts.push({ fact: r.label, from: "shared" });
   }
   // Credibility line from the user's own projects if the reasons didn't already cover their work
   if (rest.length === 0 && p.evidence[0]) {
-    lines.push(`Most recently, I ${p.evidence[0].text}.`);
+    lines.push({ text: `Most recently, I ${p.evidence[0].text}.`, from: "you", fact: `From your CV: ${p.evidence[0].source}` });
     facts.push({ fact: p.evidence[0].text, from: "you" });
   }
 
@@ -74,18 +79,19 @@ export function composeEmail(p: ProfileFacts, s: Startup, f: Founder, m: Match, 
       : tone === "direct"
         ? `Is ${s.name} open to ${ask}? If so, I'd love 15 minutes to show you what I've built.`
         : `Would you be open to a 15-minute chat about ${ask} at ${s.name}? Happy to share more about my work.`;
-  lines.push(askLine);
+  lines.push({ text: askLine, fact: "Your ask (from your preferences)", from: "you" });
 
   const sign = tone === "formal" ? "Kind regards," : tone === "direct" ? "Best," : "Thanks,";
   const links = [p.links.github, p.links.linkedin, p.links.portfolio].filter(Boolean).map((l) => (l!.startsWith("http") ? l! : `https://${l}`));
 
   // Paragraphs: hook+intro together, then why, then evidence, then ask
-  const paras: string[] = [];
-  if (hook) paras.push(`${lines.shift()} ${lines.shift()}`);
-  else paras.push(lines.shift()!);
-  for (const l of lines) paras.push(l);
+  const paragraphs: Seg[][] = [[{ text: greet }]];
+  if (hook) paragraphs.push([lines.shift()!, lines.shift()!]);
+  else paragraphs.push([lines.shift()!]);
+  for (const l of lines) paragraphs.push([l]);
+  paragraphs.push([{ text: [sign, p.name || me, ...links].join("\n") }]);
 
-  const body = [greet, "", paras.join("\n\n"), "", sign, p.name || me, ...links].join("\n");
+  const body = paragraphs.map((para) => para.map((x) => x.text).join(" ")).join("\n\n");
 
   const subjects = [
     hook?.kind === "school" ? `${school?.canonical} ${student ? "student" : "alum"} → ${s.name}` : null,
@@ -95,7 +101,7 @@ export function composeEmail(p: ProfileFacts, s: Startup, f: Founder, m: Match, 
     `Quick question about ${s.name}`,
   ].filter((x): x is string => Boolean(x));
 
-  return { subject: subjects[0], subjects: subjects.slice(0, 3), body, factsUsed: dedupe(facts), wordCount: body.split(/\s+/).length };
+  return { subject: subjects[0], subjects: subjects.slice(0, 3), body, paragraphs, factsUsed: dedupe(facts), wordCount: body.split(/\s+/).length };
 }
 
 const capital = (s: string) => s.charAt(0).toUpperCase() + s.slice(1);

@@ -82,7 +82,7 @@ export function scoreFounder(p: ProfileFacts, s: Startup, f: Founder): Match {
   // 4. Sector the user said they want
   const sectorHits = s.sectors.filter((x) => p.prefs.sectors.includes(x));
   if (sectorHits.length) {
-    reasons.push({ kind: "sector", weight: WEIGHTS.sector, label: `${SECTOR_LABELS[sectorHits[0]] ?? sectorHits[0]}: a sector you picked` });
+    reasons.push({ kind: "sector", weight: WEIGHTS.sector, label: `${capitalize(SECTOR_LABELS[sectorHits[0]] ?? sectorHits[0])}, a sector you picked` });
   }
 
   // 5. Tech stack overlap (only for startups with a publicly known stack)

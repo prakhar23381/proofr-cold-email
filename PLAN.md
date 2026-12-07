@@ -1,6 +1,6 @@
 # PLAN.md — Cold-emailing tool for Indian startups (Proofr assignment)
 
-> **Working name:** *Outreach* (placeholder, pick a final name at the frontend checkpoint)
+> **Name:** **Common Ground** (decided at the Phase 3 checkpoint)
 > **Deadline:** Monday 7 Dec 2026, **18:00 IST** (planned at 13:38 IST, so about **4h 20m** of work time)
 > **Submit:** https://tally.so/r/KplXXz with a hosted tool link, a GitHub repo with a README, a Methodology Google Doc, a database note, and an optional "beyond" note.
 
@@ -258,6 +258,17 @@ The method: split the text into sections (Education / Experience / Skills / Proj
 ---
 
 ## 6. ⛔ Phase 3 checkpoint: frontend discussion (before any UI code)
+
+### ✅ Decisions (13:58 IST)
+- **Layout:** linear 5-step wizard, close to the reference flow: **1 Background, 2 People, 3 Profiles, 4 Review & send, 5 Track**. Progress stepper at the top, Back/Next at the bottom, every step reachable once unlocked.
+- **Visual direction:** **Dark pro**. Dark UI, high-contrast type, one neon-ish accent, dense but readable.
+- **Signature touches (all four):** shared-ground card (You ↔ Founder), animated CV-parse reveal, keyboard review queue (J/K, E, ⌘↵), fact-to-sentence highlighting in the email.
+- **Name:** Common Ground.
+
+### Status at the checkpoint
+Phases 0–2 were done by 13:58: the app is live, the data and email verification are in, the backend APIs are tested (9 unit tests).
+
+### Original agenda
 
 We stop here and decide these together:
 
